@@ -12,13 +12,13 @@ Retrieved (2021, July 21),
 from https://www.nationalgeographic.org/encyclopedia/delta/
 
 <a id="2">[2]</a> 
-National Park Service. (2019, March 20). 
+National Park Service (NPS). (2019, March 20). 
 *Delta Landforms*.
 Retrieved (2021, July 21),
 from https://www.nps.gov/articles/delta-landforms.htm
 
 <a id="3">[3]</a>
-Proceedings of the National Academy of Sciences of the United States of America. (2007, October 23).
-*Modeling River Delta Formation*
-Retrieved (2021, July 21)
+Proceedings of the National Academy of Sciences of the United States of America (PNAS). (2007, October 23).
+*Modeling River Delta Formation*.
+Retrieved (2021, July 21),
 from https://www.pnas.org/content/104/43/16804
