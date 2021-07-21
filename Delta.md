@@ -18,5 +18,3 @@ Proceedings of the National Academy of Sciences of the United States of America.
 *Modeling River Delta Formation*
 Retrieved (2021, July 21)
 from https://www.pnas.org/content/104/43/16804
-
-<a id="4">[4]</a>
