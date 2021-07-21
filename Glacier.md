@@ -2,7 +2,7 @@ To describe glaciers, they “are defined as ice masses that move under their ow
 
 Of the two major glacier, alpine glaciers are those that, “pulled by gravity, ...move slowly down a valley. Some glaciers, called hanging glaciers, don't flow the entire length of a mountain,” and ice sheets “spread out from its center,” with “the great mass of ice in a glacier behav[ing] plastically, or like a liquid. It flows, oozes, and slides over uneven surfaces until it covers everything in its path” [[2]](#2). 
 
-A formation of snow officially becomes a glacier “when the weight of the ice and snow (thickening snowfield) becomes great enough, [and] they begin to move (flow down-slope),” andthe appearance of “signs of flow... in a perennial snow patch” will occur (ASF, 2019). The immense glacial weight leads to “so much pressure that the firn and snow melt without any increase in temperature. The meltwater makes the bottom of the heavy glacier slicker and more able to spread across the landscape” [[2]](#2).
+A formation of snow officially becomes a glacier “when the weight of the ice and snow (thickening snowfield) becomes great enough, [and] they begin to move (flow down-slope),” andthe appearance of “signs of flow... in a perennial snow patch” will occur [[3]](#3). The immense glacial weight leads to “so much pressure that the firn and snow melt without any increase in temperature. The meltwater makes the bottom of the heavy glacier slicker and more able to spread across the landscape” [[2]](#2).
 
 For this glacial formation, temperatures are expected to be “at or close to 0°C [32°F] [for temperate glaciers], while the upper part of the Antarctic ice sheet may be as cold as -40 to -60°C[-40 to -76°F]” [[4]](#4). 
 
