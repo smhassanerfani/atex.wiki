@@ -4,7 +4,7 @@ In freshwater swamps in the United States, “cypress and tupelo trees grow... [
 
 Swamps, environments with a wide variety of fauna, as seen in Graph 1 for a breakdown for two different swamps, are usually found in climates mirroring that of the Creeping Swamp found near Greenville, North Carolina [[2]](#2). This swamp usually has a warm temperate climate with long, warm summers and short, cool winters, and the amount of precipitation is, on average, 120 cm distributed throughout the year. The water is also moderately acidic (4.3 to 5.7 pH) with a high concentration of Dissolved Organic Carbon [[3]](#3).
 
-Figure 1: Fauna Recorded in Two Swamp Forests
+Graph 1: Fauna Recorded in Two Swamp Forests
 
 Swamps set themselves apart visually with dark, often murky brown water, and “are transition areas. They are neither totally land nor totally water” [[1]](#1). In the case of the Great Dismal Swamp waters, this is apparent, along with low “dissolved concentrations of inorganic solutes,” and “characteristics [including] ...their high [Dissolved Organic Carbon] concentrations, yellow-brown color, and low pH” [[4]](#4). 
 
