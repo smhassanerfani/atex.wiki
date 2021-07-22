@@ -5,6 +5,6 @@ Another defining character of a sea is that it is always saltwater and also "cov
 ## References
 <a id="1">[1]</a>
 National Geographic Society. (2019, October 21).
-*Ocean*
-Retrieved (2021, July 22)
+*Ocean*.
+Retrieved (2021, July 22),
 from https://www.nationalgeographic.org/encyclopedia/ocean/
