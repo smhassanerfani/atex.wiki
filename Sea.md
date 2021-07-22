@@ -3,6 +3,7 @@ Sea or Oceans will have rough water and a noticeable horizon to indicate the mas
 Another defining character of a sea is that it is always saltwater and also "covers about 71 percent of Earth’s surface"[[1]](#1). In this case, our definition of sea is more closely relatable to an ocean. Therefore, a sea is not surrounded by land but rather has a shoreline and a horizon line made by the water in the distance. There is still much to be discovered when it comes to the ocean, including its many creatures since it is such a vast body of water.
 
 ## References
+<a id="1">[1]</a>
 National Geographic Society. (2019, October 21).
 *Ocean*
 Retrieved (2021, July 22)
