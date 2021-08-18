@@ -1,10 +1,12 @@
-As the National Geographic Society [[1]](#1) defines them, swamps are “area[s] of land permanently saturated, or filled, with water. Many swamps are even covered by water. There are two main types of swamps: freshwater swamps and saltwater swamps.” 
+As the National Geographic Society [[1]](#1) defines them, swamps are “areas of land permanently saturated, or filled, with water. Many swamps are even covered by water. There are two main types of swamps: freshwater swamps and saltwater swamps.” 
 
-In freshwater swamps in the United States, “cypress and tupelo trees grow... [and] Spanish mossmay hang from the branches... [with] tiny plants called duckweed cover[ing] the water’s surface.Shrubs and bushes may grow beneath the trees, [and] ...cypress knees [may]... poke out as muchas 4 meters above the water” [[1]](#1). This environment differs from that of saltwater swamps, which “form on tropical coastlines... beginning with bare flats of mud and sand that are thinly covered by seawater during high tides, ...[and] plants that are able to tolerate tidal flooding, such as mangrove trees, begin to grow and soon form thickets of roots and branches” [[1]](#1). 
+In freshwater swamps in the United States, “cypress and tupelo trees grow and Spanish moss may hang from the branches with tiny plants called duckweed covering the water’s surface. Shrubs and bushes may grow beneath the trees, and cypress knees may poke out as much as 4 meters above the water” [[1]](#1). This environment differs from that of saltwater swamps, which “form on tropical coastlines beginning with bare flats of mud and sand that are thinly covered by seawater during high tides, and plants that are able to tolerate tidal flooding, such as mangrove trees, begin to grow and soon form thickets of roots and branches” [[1]](#1). 
 
 Swamps, environments with a wide variety of fauna, as seen in Graph 1 for a breakdown for two different swamps, are usually found in climates mirroring that of the Creeping Swamp found near Greenville, North Carolina [[2]](#2). This swamp usually has a warm temperate climate with long, warm summers and short, cool winters, and the amount of precipitation is, on average, 120 cm distributed throughout the year. The water is also moderately acidic (4.3 to 5.7 pH) with a high concentration of Dissolved Organic Carbon [[3]](#3).
 
+<p align="center">
 <img src="https://github.com/smhassanerfani/atex/blob/main/wiki/wiki_swamp_fig01.png" width="50%"/>
+</p>
 
 Figure 1: Fauna Recorded in Two Swamp Forests
 
