@@ -7,7 +7,7 @@
 * [Estuary](https://github.com/smhassanerfani/atex/wiki/Estuary)
 * [Flood](https://github.com/smhassanerfani/atex/wiki/Flood)
 * [Glacier](https://github.com/smhassanerfani/atex/wiki/Glacier)
-* [Hot Spring](https://github.com/smhassanerfani/atex/wiki/Hot Spring)
+* [Hot-Spring](https://github.com/smhassanerfani/atex/wiki/Hot-Spring)
 * [Lake](https://github.com/smhassanerfani/atex/wiki/Lake)
 * [Pool](https://github.com/smhassanerfani/atex/wiki/Pool)
 * [Puddle](https://github.com/smhassanerfani/atex/wiki/Puddle)
