@@ -7,8 +7,9 @@ Swamps, environments with a wide variety of fauna, as seen in Graph 1 for a brea
 <p align="center">
 <img src="https://github.com/smhassanerfani/atex/blob/main/wiki/wiki_swamp_fig01.png" width="50%"/>
 </p>
-
+<p align="center">
 Figure 1: Fauna Recorded in Two Swamp Forests
+</p>
 
 Swamps set themselves apart visually with dark, often murky brown water, and “are transition areas. They are neither totally land nor totally water” [[1]](#1). In the case of the Great Dismal Swamp waters, this is apparent, along with low “dissolved concentrations of inorganic solutes,” and “characteristics [including] ...their high [Dissolved Organic Carbon] concentrations, yellow-brown color, and low pH” [[4]](#4). 
 
