@@ -1,4 +1,4 @@
-Welcome to the ATeX wiki!
+Welcome to the ATeX Wiki!
 
 ![](https://github.com/smhassanerfani/atex/blob/main/wiki/wiki_cover.jpeg)
 
